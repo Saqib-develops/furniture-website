@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("images/hero.png") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    font-weight: 600;
+}
+
+.hero-content p {
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+.location {
+    margin-top: 15px;
+}
+
+.buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    margin: 5px;
+    display: inline-block;
+}
+
+.call {
+    background: #8b5e3c;
+    color: white;
+}
+
+.whatsapp {
+    background: #25D366;
+    color: white;
+}
+
+/* SECTION */
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+/* PRODUCTS */
+.products {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* WHY US */
+.why-us {
+    background: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.why-us ul {
+    list-style: none;
+}
+
+.why-us li {
+    margin: 12px 0;
+    font-weight: 300;
+}
+
+/* GALLERY */
+.gallery {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+.contact {
+    background: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: #bbb;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Krishna Furnitures | Quality Furniture in Lucknow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #F4F4F4;
+            color: #333;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 90vh;
+            background:
+                linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("images/hero.png") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            color: #F5F5F5;
+        }
+
+        .hero-content p {
+            margin-top: 10px;
+            font-weight: 300;
+            color: #F5F5F5;
+        }
+
+        .location {
+            margin-top: 15px;
+            font-size: 0.95rem;
+        }
+
+        .buttons {
+            margin-top: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 5px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 0.95rem;
+            color: white;
+        }
+
+        .call {
+            background: #8B5E3C;
+        }
+
+        .whatsapp {
+            background: #25D366;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #3A2A1F;
+        }
+
+        /* PRODUCTS */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid #8B5E3C;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        /* WHY US */
+        .why-us {
+            background: white;
+        }
+
+        .why-us ul {
+            list-style: none;
+        }
+
+        .why-us li {
+            margin: 12px 0;
+            font-weight: 300;
+        }
+
+        /* GALLERY */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* CONTACT */
+        .contact {
+            background: white;
+        }
+
+        .contact p {
+            margin: 6px 0;
+        }
+
+        .contact iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #3A2A1F;
+            color: #E0E0E0;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Krishna Furnitures</h1>
+            <p>Quality Furniture for Homes & Offices</p>
+            <p class="location">📍 Opposite Sapna Clarks, Near Mazar Wali gali, Lucknow</p>
+
+            <div class="buttons">
+                <a href="tel:9935028818" class="btn call">Call Now</a>
+                <a href="https://wa.me/9935028818" class="btn whatsapp">WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products">
+        <h2>Our Products</h2>
+
+        <div class="product-grid">
+            <div class="product">Sofa Sets</div>
+            <div class="product">Beds & Mattresses</div>
+            <div class="product">Dining Tables</div>
+            <div class="product">Wardrobes</div>
+            <div class="product">Office Chairs</div>
+            <div class="product">Custom Furniture</div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why-us">
+        <h2>Why Choose Us</h2>
+
+        <ul>
+            <li>✔ 10+ Years of Experience</li>
+            <li>✔ Quality & Durable Materials</li>
+            <li>✔ Custom Orders Available</li>
+            <li>✔ Affordable Pricing</li>
+            <li>✔ Trusted Local Store</li>
+        </ul>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+        <h2>Gallery</h2>
+
+        <div class="gallery-grid">
+            <img src="images/image1.jpg">
+            <img src="images/image2.jpg">
+            <img src="images/image3.jpg">
+            <img src="images/image4.jpg" height="300px" width="450px">
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact">
+        <h2>Visit Our Store</h2>
+
+        <p>📍 Opposite Sapna Clarks, Lucknow</p>
+        <p>🕘 Open: 10 AM – 9 PM (All Days)</p>
+        <p>📞 Phone: 9935028818</p>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.0794757411745!2d80.9650833!3d26.900972700000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399957bc1635b6a1%3A0xf4c92b4b7c98c5e7!2sKrishna%20Furniture!5e0!3m2!1sen!2sin!4v1769630119108!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© Krishna Furnitures</p>
+    </footer>
+
+</body>
+
+</html>
